@@ -34,6 +34,7 @@ cesaloz
 - Valentina
 - [Nei21ker](https://github.com/Nei21ker/ramafruit.git)
 - [AdrianLoaiza](Azalon70)
+- [Tomas Rodriguez](https://github.com/Sthulinger07)
 - [Javier-VA671](https://github.com/Javier-VA671)
 - [Sebastian-alvarez](https://github.com/sebasalvarez1478)
 - [Francisco Martinez](https://github.com/Jesus241103)
