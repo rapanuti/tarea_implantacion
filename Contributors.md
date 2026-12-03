@@ -1,6 +1,6 @@
-# Contributors
+﻿# Contributors
 -[Heanniel] (https://github.com/Heanniel)
--- [6D-pixel](https://github.com/6D-pixel) 💪😠
+-- [6D-pixel](https://github.com/6D-pixel) ðŸ’ªðŸ˜ 
 - [Thomas Bui](https://github.com/tbui468)
 - [Sluchainost](https://github.com/Sluchainost)
 - [duma12322](https://github.com/duma12322)
@@ -21,9 +21,9 @@ cesaloz
 - [Diego](https://github.com/DiegoJimenez12)
 - [wjsalassalazar](https://github.com/wjsalassalazar)
 - [andislop](https://github.com/andislop)xz
-- [Danielings](https://github.com/Danielings) ✌
+- [Danielings](https://github.com/Danielings) âœŒ
 - [UdinBebek]()
-- [cesarcastdj](https://github.com/cesarcastdj) ✨
+- [cesarcastdj](https://github.com/cesarcastdj) âœ¨
 - [ruthoropeza03](https://github.com/ruthoropeza03)
 - [michiveruska](https://github.com/michiveruska)
 - [Saka kolade](https://github.com/fizzwic)
@@ -45,6 +45,7 @@ cesaloz
 - [JorgeLuis](https://github.com/JorgeDuranAlcala)
 - MichelleDelgado(https://github.com/Shell1809)
 - [cesaloz](https://github.com/cesaloz/)
+- [Reyber Carrasco](https://github.com/ReyberCarrasco32)
 - [Jhoncarl](https://github.com/Jhoncarl2)
 - [LuisanaBMG](https://github.com/LuisanaBMG)
 - [alejoprograming26](https://github.com/alejoprograming26)
@@ -64,14 +65,14 @@ cesaloz
 - [Desideria1](https://github.com/Desideria1)
 - [JhonniferC2](https://github.com/JhonniferC)
 - [JustVelio](https://github.com/justvelio)
-- [John Sandoval 🚀](https://github.com/jsandoval1)
+- [John Sandoval ðŸš€](https://github.com/jsandoval1)
 - [Andrew17best](https://github.com/Andrew17best)
 - [jesusdrs03](https://github.com/Jesusdrs03)
 - [Engelberth Gomez](https://github.com/Engelberth2710)
 - [Desideria1](https://github.com/Desideria1)
-- [José Ramírez](https://github.com/Rekt3453)
+- [JosÃ© RamÃ­rez](https://github.com/Rekt3453)
 - [JustVelio](https://github.com/justvelio)
-- [John Sandoval 🚀](https://github.com/jsandoval1)
+- [John Sandoval ðŸš€](https://github.com/jsandoval1)
 - [JhonniferC](https://github.com/JhonniferC)
 - [Andrew17best](https://github.com/Andrew17best)
   [Jahdiel Asota](https://github.com/jahdieldacostar-bot)
