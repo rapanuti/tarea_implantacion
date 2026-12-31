@@ -123,6 +123,8 @@ Pronto fusionaré todos los cambios en la rama principal de este proyecto. Recib
 
 ¡Felicitaciones! ¡Acabas de completar el flujo de trabajo estándar de bifurcación -> clonación -> edición -> solicitud de incorporación de cambios que encontrarás a menudo como colaborador!
 
+Si esta actividad te sirvió, puedes dejarle una estrella ⭐ al repositorio con el botón **Star**, arriba a la derecha. Es opcional y no afecta tu entrega.
+
 
 
 
