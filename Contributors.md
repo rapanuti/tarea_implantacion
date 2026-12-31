@@ -94,5 +94,6 @@ cesaloz
 - [Jose Angel Freitez](https://github.com/joseangelfreitez187-cpu)
 - [Angelo Penso](https://github.com/angelopensodev-boop)
 - [Benitth Suarez](https://github.com/benitth8suarez-stack)
+- [Humberto Rodriguez](https://github.com/hrotzank)
 main
 
