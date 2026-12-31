@@ -10,6 +10,7 @@ cesaloz
 - [Anderson3012](https://github.com/Anderson3012)
   cesaloz
   eucarys
+- [EUCLI23](https://github.com/EUCLI23)
 - [Cesar Rojas](https://github.com/Cesardavid-24).
 - [Albany Hernandez](https://github.com/albanyh03-oss)
 =[CesarGraterol](https://github.com/cdga2004)
